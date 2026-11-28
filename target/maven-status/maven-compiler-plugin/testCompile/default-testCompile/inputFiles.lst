@@ -1,7 +1,0 @@
-/Users/yasinkanli/Projects/ddd-ecommerce/src/test/java/com/yasinkanli/microservice/dddecommerce/DddEcommerceApplicationTests.java
-/Users/yasinkanli/Projects/ddd-ecommerce/src/test/java/com/yasinkanli/microservice/dddecommerce/OrderFlowIntegrationTest.java
-/Users/yasinkanli/Projects/ddd-ecommerce/src/test/java/com/yasinkanli/microservice/dddecommerce/inventory/StockItemTest.java
-/Users/yasinkanli/Projects/ddd-ecommerce/src/test/java/com/yasinkanli/microservice/dddecommerce/order/OrderTest.java
-/Users/yasinkanli/Projects/ddd-ecommerce/src/test/java/com/yasinkanli/microservice/dddecommerce/payment/PaymentTest.java
-/Users/yasinkanli/Projects/ddd-ecommerce/src/test/java/com/yasinkanli/microservice/dddecommerce/shared/MoneyTest.java
-/Users/yasinkanli/Projects/ddd-ecommerce/src/test/java/com/yasinkanli/microservice/dddecommerce/shipping/ShipmentTest.java

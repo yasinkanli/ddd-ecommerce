@@ -1,7 +1,0 @@
-com/yasinkanli/microservice/dddecommerce/shared/MoneyTest.class
-com/yasinkanli/microservice/dddecommerce/OrderFlowIntegrationTest.class
-com/yasinkanli/microservice/dddecommerce/payment/PaymentTest.class
-com/yasinkanli/microservice/dddecommerce/DddEcommerceApplicationTests.class
-com/yasinkanli/microservice/dddecommerce/shipping/ShipmentTest.class
-com/yasinkanli/microservice/dddecommerce/order/OrderTest.class
-com/yasinkanli/microservice/dddecommerce/inventory/StockItemTest.class
