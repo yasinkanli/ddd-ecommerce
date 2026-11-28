@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ClaudeCodeEditorTabs">
+    <option name="activeSessionId" value="25ae5ec1-add2-4a34-9af7-7d11998750a2" />
+    <option name="openSessionIds">
+      <list>
+        <option value="ad079d80-f6f5-48de-8880-f1df9bae3d76" />
+        <option value="25ae5ec1-add2-4a34-9af7-7d11998750a2" />
+      </list>
+    </option>
+    <option name="sessionPaths">
+      <map>
+        <entry key="25ae5ec1-add2-4a34-9af7-7d11998750a2" value="/sessions/aee43ef7-5c23-4504-9a09-c00fe692e9ce" />
+        <entry key="ad079d80-f6f5-48de-8880-f1df9bae3d76" value="/sessions/dba7641f-922e-4494-9e99-9ea46fa14558" />
+      </map>
+    </option>
+    <option name="sessionTitles">
+      <map>
+        <entry key="25ae5ec1-add2-4a34-9af7-7d11998750a2" value="Javadoc ve yorumlar" />
+        <entry key="ad079d80-f6f5-48de-8880-f1df9bae3d76" value="DDD e-ticaret örnek projesi" />
+      </map>
+    </option>
+  </component>
+</project>

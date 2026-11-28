@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.yasinkanli.microservice.dddecommerce.DddEcommerceApplicationTests
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.070 s -- in com.yasinkanli.microservice.dddecommerce.DddEcommerceApplicationTests
