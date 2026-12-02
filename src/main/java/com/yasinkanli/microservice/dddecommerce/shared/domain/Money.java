@@ -2,6 +2,7 @@ package com.yasinkanli.microservice.dddecommerce.shared.domain;
 
 import java.math.BigDecimal;
 import java.math.RoundingMode;
+import java.util.Locale;
 
 public record Money(BigDecimal amount, String currency) {
 
@@ -9,7 +10,7 @@ public record Money(BigDecimal amount, String currency) {
 
   public Money {
     Assert.notNull(amount, "Tutar");
-    currency = Assert.notBlank(currency, "Para birimi");
+    currency = Assert.notBlank(currency, "Para birimi").toUpperCase(Locale.ROOT);
     if (amount.signum() < 0) {
       throw new DomainException("Tutar negatif olamaz");
     }
